@@ -5,7 +5,7 @@ You can get information of api <a href="https://developers.naver.com/docs/search
 <br>
 You should get your own key, and change the values of clientId and clientSecret.<br>
 <br>
-Also, you should add library(json-simple-1.1.1.jar) to the project to avoid error.<br>
+Also, you should add library(json-simple-1.1.1.jar inside the file named resources) to the project to avoid error.<br>
 When you are using Spring Framework, you can do this by easily adding one dependency as below.<br>
 <code>
 < dependency ><br>
