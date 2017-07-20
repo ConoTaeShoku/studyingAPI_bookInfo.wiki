@@ -13,7 +13,7 @@ When you are using Spring Framework, you can do this by easily adding one depend
     < artifactId >json-simple< /artifactId ><br>
     < version >1.1.1< /version ><br>
 < /dependency ><br>
-< /code ><br>
+</code><br>
 <br>
 Comments are what I used for debugging, so running the code with them un-commented might help you understand the code.<br>
 <br>
