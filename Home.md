@@ -7,11 +7,13 @@ You should get your own key, and change the values of clientId and clientSecret.
 <br>
 Also, you should add library(json-simple-1.1.1.jar) to the project to avoid error.<br>
 When you are using Spring Framework, you can do this by easily adding one dependency as below.<br>
+<code>
 <dependency>
     <groupId>com.googlecode.json-simple</groupId>
     <artifactId>json-simple</artifactId>
     <version>1.1.1</version>
 </dependency>
+</code>
 <br>
 Comments are what I used for debugging, so running the code with them un-commented might help you understand the code.<br>
 <br>
